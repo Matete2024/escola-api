@@ -56,6 +56,12 @@ Crio primeiro o professor e o estudante, depois a disciplina e só no fim a clas
 { "nota": 15.5, "observacao": "Bom", "estudante": { "id": 1 }, "disciplina": { "id": 1 } }
 ```
 
-## O que falta melhorar
+## Respostas de erro
 
-Se eu repetir um e-mail ou apagar um professor que ainda tem disciplinas, a API responde com o erro 500. O mais correcto seria 409.
+| Código | Quando aparece |
+|---|---|
+| 400 | Envio dados inválidos ou esqueço o ID do professor, estudante ou disciplina |
+| 404 | Procuro um ID que não existe |
+| 409 | Repito um e-mail ou uma matrícula, ou tento apagar um registo que ainda está em uso |
+
+O 409 não estava na ficha. Acrescentei-o porque nestes casos a API respondia com o erro 500.
