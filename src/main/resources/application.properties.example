@@ -1,0 +1,12 @@
+spring.application.name=api
+
+# Conexao com MySQL
+spring.datasource.url=jdbc:mysql://localhost:3306/escola_db?createDatabaseIfNotExist=true&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=sua_senha_aqui
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# Configuracao JPA / Hibernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
