@@ -37,6 +37,7 @@ public class ClassificacaoService {
         Disciplina disciplina = disciplinaService.buscarPorId(classificacao.getDisciplina().getId());
         classificacao.setEstudante(estudante);
         classificacao.setDisciplina(disciplina);
+        classificacao.setId(null); // assim o POST cria sempre um registo novo
         return repository.save(classificacao);
     }
 

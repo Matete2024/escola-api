@@ -24,6 +24,7 @@ public class EstudanteService {
     }
 
     public Estudante criar(Estudante estudante) {
+        estudante.setId(null); // assim o POST cria sempre um registo novo
         return repository.save(estudante);
     }
 

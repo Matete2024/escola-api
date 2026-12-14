@@ -28,6 +28,7 @@ public class DisciplinaService {
     public Disciplina criar(Disciplina disciplina) {
         Professor professor = professorService.buscarPorId(disciplina.getProfessor().getId());
         disciplina.setProfessor(professor);
+        disciplina.setId(null); // assim o POST cria sempre um registo novo
         return repository.save(disciplina);
     }
 
